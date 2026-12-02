@@ -1,131 +1,131 @@
 {
   "source": "https://limitlesstcg.com/decks",
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-12-02",
   "decks": [
     {
       "name": "Dragapult ex",
-      "points": 1063,
-      "share": "35.65%"
+      "points": 2032,
+      "share": "34.52%"
     },
     {
       "name": "Basic Box",
-      "points": 347,
-      "share": "11.64%"
-    },
-    {
-      "name": "N's Zoroark ex",
-      "points": 265,
-      "share": "8.89%"
+      "points": 641,
+      "share": "10.89%"
     },
     {
       "name": "Slowking Seek Inspiration",
-      "points": 249,
-      "share": "8.35%"
+      "points": 510,
+      "share": "8.66%"
     },
     {
-      "name": "Crustle Mysterious Rock Inn",
-      "points": 175,
-      "share": "5.87%"
+      "name": "N's Zoroark ex",
+      "points": 395,
+      "share": "6.71%"
     },
     {
       "name": "Mega Excadrill ex",
-      "points": 135,
-      "share": "4.53%"
+      "points": 382,
+      "share": "6.49%"
+    },
+    {
+      "name": "Crustle Mysterious Rock Inn",
+      "points": 316,
+      "share": "5.37%"
     },
     {
       "name": "Hydrapple ex",
-      "points": 121,
-      "share": "4.06%"
+      "points": 316,
+      "share": "5.37%"
     },
     {
       "name": "Festival Lead",
-      "points": 102,
-      "share": "3.42%"
+      "points": 242,
+      "share": "4.11%"
     },
     {
       "name": "Alakazam Powerful Hand",
-      "points": 92,
-      "share": "3.09%"
+      "points": 181,
+      "share": "3.08%"
     },
     {
       "name": "Mega Rayquaza ex",
-      "points": 77,
-      "share": "2.58%"
+      "points": 131,
+      "share": "2.23%"
     },
     {
       "name": "Dhelmise Hide n' Sneak",
-      "points": 61,
-      "share": "2.05%"
-    },
-    {
-      "name": "Rocket's Honchkrow",
-      "points": 47,
-      "share": "1.58%"
+      "points": 94,
+      "share": "1.60%"
     },
     {
       "name": "Mega Lucario ex",
-      "points": 39,
-      "share": "1.31%"
+      "points": 93,
+      "share": "1.58%"
     },
     {
-      "name": "Talonflame Dusknoir",
-      "points": 37,
+      "name": "Rocket's Honchkrow",
+      "points": 73,
       "share": "1.24%"
     },
     {
+      "name": "Talonflame Dusknoir",
+      "points": 67,
+      "share": "1.14%"
+    },
+    {
       "name": "Mega Sharpedo ex",
-      "points": 30,
-      "share": "1.01%"
+      "points": 65,
+      "share": "1.10%"
     },
     {
       "name": "Mega Lopunny ex",
-      "points": 24,
-      "share": "0.80%"
+      "points": 63,
+      "share": "1.07%"
+    },
+    {
+      "name": "Greninja ex",
+      "points": 45,
+      "share": "0.76%"
     },
     {
       "name": "Marnie's Grimmsnarl ex",
-      "points": 15,
-      "share": "0.50%"
+      "points": 34,
+      "share": "0.58%"
+    },
+    {
+      "name": "Cynthia's Garchomp ex",
+      "points": 27,
+      "share": "0.46%"
+    },
+    {
+      "name": "Ethan's Typhlosion",
+      "points": 26,
+      "share": "0.44%"
     },
     {
       "name": "Rocket's Mewtwo ex",
-      "points": 15,
-      "share": "0.50%"
+      "points": 22,
+      "share": "0.37%"
+    },
+    {
+      "name": "Mega Starmie ex",
+      "points": 18,
+      "share": "0.31%"
+    },
+    {
+      "name": "Mew Box Memory Helix",
+      "points": 17,
+      "share": "0.29%"
     },
     {
       "name": "Beedrill ex",
       "points": 15,
-      "share": "0.50%"
-    },
-    {
-      "name": "Greninja ex",
-      "points": 14,
-      "share": "0.47%"
-    },
-    {
-      "name": "Mew Box Memory Helix",
-      "points": 12,
-      "share": "0.40%"
-    },
-    {
-      "name": "Cynthia's Garchomp ex",
-      "points": 11,
-      "share": "0.37%"
-    },
-    {
-      "name": "Ethan's Typhlosion",
-      "points": 11,
-      "share": "0.37%"
+      "share": "0.25%"
     },
     {
       "name": "Ogerpon Meganium",
-      "points": 6,
+      "points": 12,
       "share": "0.20%"
-    },
-    {
-      "name": "Mega Froslass ex",
-      "points": 5,
-      "share": "0.17%"
     }
   ]
 }
